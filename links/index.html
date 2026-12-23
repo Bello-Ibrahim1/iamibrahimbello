@@ -27,6 +27,8 @@
   p { margin: 0 0 28px; font-size: 16px; line-height: 1.4; color: #f1dfe2; }
   .links { display: grid; gap: 12px; position: relative; }
   .links a { display: grid; place-items: center; min-height: 54px; padding: 12px 20px; border-radius: 27px; background: var(--pill); color: var(--ink); font-weight: 500; font-size: 17px; text-decoration: none; transition: background .15s; }
+  .more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .more a { padding: 12px 6px; font-size: 16px; }
   .links a:hover { background: #fff; }
   .icons { display: flex; justify-content: center; gap: 10px; margin-top: 20px; position: relative; }
   .icons a { display: grid; place-items: center; width: 46px; height: 46px; color: #fff; }
@@ -46,7 +48,11 @@
     <a href="https://www.youtube.com/@iamibrahimbello">Watch on YouTube</a>
     <a href="https://open.spotify.com/show/5nuaQXSXf1Z3GUaubKcrmt">Spotify</a>
     <a href="https://podcasts.apple.com/us/podcast/odd-takes-with-ibrahim-bello/id6850926459">Apple Podcasts</a>
-    <a href="https://www.deezer.com/show/1003919721">Deezer</a>
+    <div class="more">
+      <a href="https://music.amazon.com/podcasts/400774e8-43cd-4aa5-a25e-50eb25281448">Amazon</a>
+      <a href="https://www.iheart.com/podcast/53-odd-takes-with-ibrahim-bell-352841957/">iHeart</a>
+      <a href="https://www.deezer.com/show/1003919721">Deezer</a>
+    </div>
     <a href="../">See my work</a>
   </nav>
   <nav class="icons" aria-label="Social media">
