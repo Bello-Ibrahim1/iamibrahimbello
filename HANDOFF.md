@@ -82,4 +82,4 @@ Check it is still 1 page. Linked from the nav, hero links, menu and Contact. Cop
 
 ## Links page (2026-12-22)
 `links/index.html` → https://iamibrahimbello.xyz/links/ (his own Linktree: plain plum background, round photo, pill buttons, icons).
-Live: YouTube, Spotify, Apple Podcasts, Instagram @iamibrahimbello (his creator account; @dfwbell0 is personal and stays on the main site only). Still hidden: TikTok (@iamibrahimbello, once saved). To switch one on, put the link in `href` and delete `data-soon`.
+Live: YouTube, Spotify, Apple Podcasts, Instagram @iamibrahimbello (his creator account; @dfwbell0 is personal and stays on the main site only). TikTok @iamibrahimbello is live too. To switch one on, put the link in `href` and delete `data-soon`.
