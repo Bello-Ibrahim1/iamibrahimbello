@@ -79,3 +79,7 @@ Check it is still 1 page. Linked from the nav, hero links, menu and Contact. Cop
    (he asked); captions in `PROJECTS` slides are alt text only. "Day one" was removed from Moments (it's in the hero).
 4. Optional: a real (patient-data-free) screenshot of the Clinical Data Assistant; a sharper Megan Hardin photo;
    TikTok/YouTube links once he has them.
+
+## Links page (2026-12-22)
+`links/index.html` → https://iamibrahimbello.xyz/links/ (his own Linktree: plain plum background, round photo, pill buttons, icons).
+Hidden until he has the URLs: YouTube, Spotify, Apple Podcasts, TikTok. To switch one on, put the link in `href` and delete `data-soon`.
